@@ -1,0 +1,72 @@
+export const products = [
+  {
+    id: 1,
+    name: "Wireless Noise-Cancelling Headphones",
+    price: 14999,
+    image: "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=800&q=80",
+    category: "Electronics",
+  },
+  {
+    id: 2,
+    name: "Ergonomic Office Chair",
+    price: 12500,
+    image: "https://images.unsplash.com/photo-1505843490538-5133c6c7d0e1?w=800&q=80",
+    category: "Home",
+  },
+  {
+    id: 3,
+    name: "Ceramic Coffee Mug",
+    price: 499,
+    image: "https://images.unsplash.com/photo-1514228742587-6b1558fcca3d?w=800&q=80",
+    category: "Home",
+  },
+  {
+    id: 4,
+    name: "Smart Watch Series 7",
+    price: 29999,
+    image: "https://images.unsplash.com/photo-1579586337278-3befd40fd17a?w=800&q=80",
+    category: "Electronics",
+  },
+  {
+    id: 5,
+    name: "Mechanical Keyboard",
+    price: 8500,
+    image: "https://images.unsplash.com/photo-1595225476474-87563907a212?w=800&q=80",
+    category: "Electronics",
+  },
+  {
+    id: 6,
+    name: "Minimalist Desk Lamp",
+    price: 2100,
+    image: "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?w=800&q=80",
+    category: "Home",
+  },
+  {
+    id: 7,
+    name: "Yoga Mat with Alignment Lines",
+    price: 1299,
+    image: "https://images.unsplash.com/photo-1601925260368-ae2f83cf8b7f?w=800&q=80",
+    category: "Fitness",
+  },
+  {
+    id: 8,
+    name: "Adjustable Dumbbell Set",
+    price: 15999,
+    image: "https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?w=800&q=80",
+    category: "Fitness",
+  },
+  {
+    id: 9,
+    name: "Stainless Steel Water Bottle",
+    price: 899,
+    image: "https://images.unsplash.com/photo-1602143407151-7111542de6e8?w=800&q=80",
+    category: "Fitness",
+  },
+  {
+    id: 10,
+    name: "Bluetooth Portable Speaker",
+    price: 4500,
+    image: "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?w=800&q=80",
+    category: "Electronics",
+  }
+];
